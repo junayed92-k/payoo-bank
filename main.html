@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Main</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body  class="bg-slate-800">
+    <section class="max-w-md min-h-screen mx-auto py-6 bg-gray-200">
+        <header>
+            <nav class="flex justify-around items-center">
+                <img class="w-16" src="assets/Group.png" alt="">
+                <div>
+                    <h3 class="text-3xl font-bold"> $ <span id="main-balance">4500</span></h3>
+                    <p class="border rounded p-1">avaliable balance</p>
+                </div>
+                <button class="btn">lagout</button>
+            </nav>
+            <section class="mt-10">
+                <h1 class="text-2xl font-bold mb-2">Welcome to payooo!</h1>
+                <p>Enjoy easy and convenient financial services with us. Cashout is low asd</p>
+
+            <div class="cards grid grid-cols-3 mt-14 gap-2 p-2">
+                <div id="add-money-box" class="box border cursor-pointer p-4 text-center rounded-sm">
+                    <img class="w-8 mx-auto" src="assets/wallet1.png" alt="">
+                    <h3>Add Money</h3>
+                </div>
+                <div id="cashout-box" class="box border p-4 text-center rounded-sm">
+                    <img class="w-8 mx-auto" src="assets/send1.png" alt="">
+                    <h3>Cashout</h3>
+                </div>
+                <div class="box border p-4 text-center rounded-sm">
+                    <img class="w-8 mx-auto" src="assets/money1.png" alt="">
+                    <h3>Transfer mony</h3>
+                </div>
+                <div class="box border p-4 text-center rounded-sm">
+                    <img class="w-8 mx-auto" src="assets/bonus1.png" alt="">
+                    <h3>Get Borus</h3>
+                </div>
+                <div id="transection-box" class="box border p-4 text-center rounded-sm">
+                    <img class="w-8 mx-auto" src="assets/wallet1.png" alt="">
+                    <h3>Transction history</h3>
+                </div>
+                <div class="box border p-4 text-center rounded-sm">
+                    <img class="w-8 mx-auto" src="assets/wallet1.png" alt="">
+                    <h3>Add Money</h3>
+                </div>
+            </div>
+            
+  <section id="addmoney">
+            <h2>Add money</h2>
+            <div class="">
+                <div class="hero-content flex-col lg:flex-row-reverse">
+                 
+                  <div class="card w-full max-w-sm shrink-0 shadow-2xl">
+                    <div class="card-body">
+                        <legend>Select Bank</legend>
+                        <select id="allBank" class="select">
+                            <option disabled selected >Select Bank</option>
+                            <option value="Bkash">Bkash</option>
+                            <option value="Nagad">Nagad</option>
+                            <option value="DBBL">DBBL</option>
+                            </select>
+                            <fieldset class="fieldset">
+                                <label class="label">Acount Number</label>
+                                <input  id="acount-number" value="01301301313" type="number" class="input" placeholder="type your number" required/>
+                                <label class="label">Amount</label>
+                                <input id="amount" type="text" class="input" placeholder="type your amount" required/>
+                                <label class="label">Pin</label>
+                                <input id="pin" value="1234" type="pin" class="input" placeholder="type your pin" required/>
+                                <div><a class="link link-hover">Forgot password?</a></div>
+                                <button id="add-money" class="btn btn-neutral bg-blue-700 mt-4">Add Money</button>
+                              </fieldset>
+                    </div>
+                  </div>
+                </div>
+              </div>
+        </section> 
+        
+        <section id="cashout"> 
+            <h2>Cash Out</h2>
+            <fieldset class="fieldset">
+                <label class="label">Acount Number</label>
+                <input  id="acount-number" value="01301301313" type="number" class="input" placeholder="type your number" required/>
+                <label class="label">Amount</label>
+                <input id="cashout-amount" type="text" class="input" placeholder="type your amount" required/>
+                <label class="label">Pin</label>
+                <input id="cashout-pin" value="1234" type="pin" class="input" placeholder="type your pin" required/>
+                <div><a class="link link-hover">Forgot password?</a></div>
+                <button id="cashout-btn" class="btn btn-neutral bg-blue-700 mt-4">Cashout</button>
+              </fieldset>  
+        </section>
+
+        <section id="transection-history">
+<h1 class="text-3xl font-bold text-red-400 text-center p-3 ">Transection History</h1>
+
+<div id="transection-container">
+
+</div>
+        </section>
+        
+            
+            </section>
+        </header>
+    </section>
+    
+    <script src="utilities/toggle.js"></script>
+    <script src="utilities/utilities.js"></script>
+    <script src="script2/addmoney2.js"></script>
+    <script src="script2/cashout.js"></script>
+    <script src="script2/transection.js"></script>
+
+</body>
+</html>
